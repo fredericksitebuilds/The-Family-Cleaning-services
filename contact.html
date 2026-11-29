@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Family Cleaning Services — Contact</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;600&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="mobile-bar">
+  <p class="brand">The Family Cleaning Services</p>
+  <button class="menu-btn">Menu</button>
+</div>
+
+<div class="layout">
+  <nav class="sidebar">
+    <div>
+      <p class="brand">The Family<br>Cleaning Services</p>
+      <span class="brand-sub">Home cleaning, done right</span>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+    </div>
+    <div class="sidebar-contact">
+      <div>(240) 422-7803</div>
+      <div><a href="mailto:hello@familycleaningservices.com">hello@familycleaningservices.com</a></div>
+      <div>Serving Frederick, MD</div>
+    </div>
+  </nav>
+
+  <main class="main">
+    <h1>Ready for a cleaner home?</h1>
+    <p>Send a few details below, or call directly — most requests get a response the same day.</p>
+
+    <!-- NOTE: this form has no backend. To make it actually send email, sign up
+         free at formspree.io, create a form, and replace the action URL below
+         with the endpoint they give you. -->
+    <form class="contact-form" action="https://formspree.io/f/your-form-id" method="POST">
+      <div>
+        <label for="name">Name</label><br>
+        <input type="text" id="name" name="name" required>
+      </div>
+      <div>
+        <label for="email">Email or phone</label><br>
+        <input type="text" id="email" name="contact" required>
+      </div>
+      <div>
+        <label for="message">What do you need cleaned?</label><br>
+        <textarea id="message" name="message" required></textarea>
+      </div>
+      <button type="submit" class="btn">Send request</button>
+    </form>
+
+    <hr class="divider">
+
+    <dl class="contact-grid">
+      <div>
+        <dt>Phone</dt>
+        <dd>(240) 422-7803</dd>
+      </div>
+      <div>
+        <dt>Email</dt>
+        <dd><a href="mailto:hello@familycleaningservices.com">hello@familycleaningservices.com</a></dd>
+      </div>
+      <div>
+        <dt>Service area</dt>
+        <dd>Frederick, MD & surrounding area</dd>
+      </div>
+    </dl>
+
+    <footer>&copy; 2026 The Family Cleaning Services · Frederick, MD</footer>
+  </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
